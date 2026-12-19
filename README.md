@@ -12,12 +12,12 @@ An AI-powered Text-to-Image Generator built with the MERN Stack (MongoDB, Expres
 🔁 View and manage your prompt history (if implemented)
 
 
-🛠️ Tech Stack
+🛠️ Tech Stack   
 -------------------------------------------------------------------------------
- Frontend: React.js, HTML5, CSS3
- Backend: Node.js, Express.js
- Database: MongoDB (via Mongoose)
- API Integration: Clipdrop API
+ Frontend:  React.js, HTML5, CSS3
+ Backend:   Node.js, Express.js
+ Database:  MongoDB (via Mongoose)
+ API Integration:  Clipdrop API
 
 Backend Setup
 cd frontend
@@ -37,12 +37,3 @@ User inputs a text prompt on the frontend.
 The backend receives the request and forwards it to Clipdrop API.
 
 The generated image is returned and displayed on the frontend.
-
-(Optional) Image and prompt history can be saved to MongoDB.
-
-📂 Folder Structure
-├── frontend/
-│   └── React frontend
-├── backend/
-│   └── Express server with API routes
-├── README.md
